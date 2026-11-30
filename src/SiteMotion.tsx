@@ -68,7 +68,7 @@ export function SiteMotion({ children }: { children: ReactNode }) {
         observer.unobserve(entry.target);
       }
     }, { threshold: 0.08 });
-    document.querySelectorAll('.section-heading, .calendar-panel, .digital-banner, .app-download-copy, .app-download-visual, .review-state, .school-contact-block, .compact-faq-intro, .compact-faq-content, .support-inner, .footer-top').forEach((element, index) => {
+    document.querySelectorAll('.section-heading, .calendar-panel, .digital-banner, .app-download-copy, .app-download-visual, .review-state, .school-contact-block, .compact-faq-intro, .compact-faq-content, .support-inner, .footer-top, .polo-schedule, .polo-docs, .polo-location, .polo-hero-card').forEach((element, index) => {
       (element as HTMLElement).style.setProperty('--reveal-delay', `${index % 3 * 75}ms`);
       observer.observe(element);
     });

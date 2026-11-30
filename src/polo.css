@@ -1,0 +1,41 @@
+.polo-hero .hero-grid{grid-template-columns:1.05fr 1fr}
+.polo-hero-card{position:relative;justify-self:center;width:min(100%,380px);padding:34px 30px 26px;background:#fff;border:1px solid #dce6f4;border-radius:16px;box-shadow:0 14px 36px #2c4e8718;color:var(--blue)}
+.polo-sun{position:absolute;top:-24px;right:26px;display:grid;place-items:center;width:62px;height:62px;border-radius:50%;background:#f2cf68;color:#7a5a08;box-shadow:0 0 0 8px #fff6d8}
+.polo-card-label{display:block;font-size:11px;font-weight:650;color:#4b6e9f;margin-bottom:10px}
+.polo-hero-card>strong{display:block;font-family:Manrope,Arial,sans-serif;font-size:31px;line-height:1.2;letter-spacing:-1.2px;color:var(--ink)}
+.polo-hero-card>strong span{font-size:19px;color:var(--blue);letter-spacing:-.5px}
+.polo-hero-card ul{list-style:none;margin:22px 0 14px;padding:18px 0 0;border-top:1px solid #e3ebf5;display:grid;gap:11px;font-size:12px;color:var(--muted)}
+.polo-hero-card li{display:flex;gap:9px;align-items:flex-start}.polo-hero-card li svg{color:#467642;margin-top:2px}.polo-hero-card li b{color:var(--ink)}
+.polo-hero-card small{font-size:10px;color:#64768a}
+.polo-round{display:flex;align-items:center;gap:14px;padding:16px 22px;background:#f0f5fc;border-bottom:1px solid #dce5f1;font-size:12px;color:var(--muted)}
+.polo-round-badge{flex-shrink:0;padding:6px 12px;border-radius:6px;background:var(--blue);color:#fff;font-size:12px;font-weight:700}
+.polo-dates{display:grid;grid-template-columns:repeat(4,1fr)}
+.polo-date{padding:26px 22px;background:#fafcff;color:var(--ink)}
+.polo-date+.polo-date{border-left:1px solid #dce5ef}
+.polo-date>span{display:flex;align-items:center;gap:7px;font-size:12px;font-weight:600;color:var(--muted)}
+.polo-date strong{display:block;margin-top:14px;font-family:Manrope,Arial,sans-serif;font-size:26px;letter-spacing:-.9px;line-height:1.2;color:var(--blue)}
+.polo-date small{display:block;margin-top:6px;font-size:10px;color:var(--muted)}
+.polo-date-appeal{background:var(--blue)}.polo-date-appeal>span,.polo-date-appeal small{color:#cfdcf0}.polo-date-appeal strong{color:#fff}
+.polo-note,.polo-warning{display:flex;align-items:flex-start;gap:10px;padding:14px;background:#f0f5fc;border-radius:6px;font-size:12px;margin:20px 0 0}
+.polo-note p,.polo-warning p{margin:0;font-size:12px;line-height:1.8}
+.polo-warning{background:#fff5e3;color:#754e12;margin-top:24px;max-width:350px}
+.polo-docs ul{list-style:none;margin:0;padding:0}
+.polo-docs li{display:flex;gap:14px;align-items:flex-start;padding:19px 0;border-top:1px solid #e7ecf3}
+.polo-docs li:last-child{padding-bottom:0}
+.polo-doc-icon{display:grid;place-items:center;flex-shrink:0;width:38px;height:38px;border-radius:9px;background:#eef4fe;color:var(--blue)}
+.polo-docs strong{display:block;font-size:13px;font-weight:650;color:var(--ink)}
+.polo-docs small{display:block;font-size:11px;color:var(--muted);margin-top:4px;line-height:1.7}
+.polo-download{display:inline-flex;align-items:center;gap:8px;margin-top:12px;padding:9px 13px;min-height:40px;border:1px solid #becfe2;border-radius:7px;color:var(--blue);font-size:11px;font-weight:650;background:#fff;transition:background .15s,border-color .15s}
+.polo-download:hover{background:#e5eef9;border-color:#8fb0d6}
+.polo-docs .polo-download small{display:inline;margin:0;padding:1px 6px;border-radius:4px;background:#e2ebf7;color:#4b6a91;font-size:9px}
+.polo-criteria p{font-size:14px;line-height:1.9}
+.polo-hours{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border-radius:8px;background:#eaf0f8;color:var(--blue);font-size:12px;font-weight:650;white-space:nowrap}
+.polo-location-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.polo-location{padding:26px;border:1px solid var(--line);border-top:3px solid #6f98cc;border-radius:9px;background:#fff}
+.polo-location-icon{display:grid;place-items:center;width:44px;height:44px;border-radius:10px;background:#eef4fe;color:var(--blue);margin-bottom:16px}
+.polo-location h3{font-size:18px;margin-bottom:6px}
+.polo-location strong{display:block;font-size:12px;color:#3d6492;font-weight:650}
+.polo-location p{margin:12px 0 0;font-size:13px;color:var(--muted);line-height:1.8}
+@media(max-width:1000px){.polo-dates{grid-template-columns:repeat(2,1fr)}.polo-date:nth-child(3){border-left:0}.polo-date:nth-child(n+3){border-top:1px solid #dce5ef}}
+@media(max-width:800px){.polo-hero .hero-grid{grid-template-columns:1fr;gap:34px}.polo-location-grid{gap:12px}.polo-warning{max-width:none}}
+@media(max-width:580px){.polo-round{flex-direction:column;align-items:flex-start;gap:8px;padding:16px 19px}.polo-hero .hero-grid{display:flex}.polo-hero-card{width:100%;padding:30px 22px 22px}.polo-hero-card>strong{font-size:27px}.polo-dates{grid-template-columns:1fr}.polo-date+.polo-date{border-left:0;border-top:1px solid #dce5ef}.polo-date:nth-child(3){border-top:1px solid #dce5ef}.polo-date strong{font-size:24px}.polo-location-grid{grid-template-columns:1fr}.polo-hours{margin-top:16px;white-space:normal}.polo-criteria p{font-size:12px}.polo-docs li{gap:11px}.polo-note{font-size:11px}footer{padding-bottom:30px}}
